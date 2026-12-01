@@ -11,7 +11,10 @@ I’m interested in data and analytics and ai.
 Excel · Data visualization  · Communicating findings
 
 ## Projects
-- [Tesla project] (https://spuonline-my.sharepoint.com/:x:/g/personal/nguyenv28_spu_edu/cQrAU6kHInbrQqUaktGebwddEgUCyT1ySKaZtbn3eAy9cfDOlA): One question:
+- [Tesla project] (https://spuonline-my.sharepoint.com/:x:/g/personal/nguyenv28_spu_edu/cQrAU6kHInbrQqUaktGebwddEgUCyT1ySKaZtbn3eAy9cfDOlA):
+- <img width="2162" height="959" alt="image" src="https://github.com/user-attachments/assets/13aca813-6710-4af3-91b7-59bc7d617058" />
+
+- One question:
 
 How did Tesla's vehicle deliveries change from 2023 to 2025?
 
