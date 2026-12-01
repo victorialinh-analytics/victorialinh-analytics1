@@ -12,7 +12,7 @@ Excel · Data visualization  · Communicating findings
 
 ## Projects
 
-
+https://github.com/victorialinh-analytics/tesla-sales-data/blob/main/README.md
 https://github.com/victorialinh-analytics/online---shopping--trends
 
 ## Contact
