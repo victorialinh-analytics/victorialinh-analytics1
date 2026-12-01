@@ -1,7 +1,7 @@
 # Hi, I’m Victoria
 
 I’m a graduate student in the MS in Data Analytics program at Seattle Pacific University.
-I’m interested in data and analytics and ai.
+I’m interested in data, analytics and ai.
 
 ## What I’m working on
 - Building my skills in Excel, data visualization, 
